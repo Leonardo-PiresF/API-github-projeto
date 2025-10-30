@@ -18,7 +18,7 @@ Este é o **único método de ordenação** implementado, conforme solicitado.
 ### Execução
 
 1.  **Edite o script `sort_repos_by_stars.py`**:
-    Altere a variável `GITHUB_USERNAME` na linha 7 para o nome de usuário que deseja pesquisar.
+    Altere a variável `GITHUB_USERNAME` na linha 5 para o nome de usuário que deseja pesquisar.
 
     ```python
     GITHUB_USERNAME = "seu_usuario_aqui" 
